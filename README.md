@@ -1,4 +1,4 @@
-# engineering-portfolio
+# farhaat-engineering-portfolio
 │# ⚡ Farhaat Dar — Electrical Engineer
 
 **MSc Electronic & Electrical Engineering | Power Systems | SCADA | Renewables | BIM**
